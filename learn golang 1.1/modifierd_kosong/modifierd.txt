@@ -1,0 +1,42 @@
+1. Access modifier di Go berfungsi untuk membatasi AKSES ANTAR PACKAGE, bukan antar file atau class.
+
+
+2. Go pakai aturan sederhana:
+
+🔑 Huruf BESAR di awal nama = PUBLIC (exported)
+🔒 Huruf kecil di awal nama = PRIVATE (unexported)
+
+
+
+3. Access modifier membatasi apa?
+
+👉 MEMBATASI AKSES ANTAR PACKAGE
+
+❌ Bukan antar file
+❌ Bukan antar struct
+❌ Bukan antar method di file yang sama
+
+
+intinya access modifier itu membatasi antara package 
+
+contoh 
+
+
+// calcuate.go 
+func tambah(a,b){
+    return a+b
+}
+
+operator.go 
+func Operator(sum,a,b){
+    if sum=="tambah"{
+        tambah(a,b)
+    }
+}
+
+
+// folder operator adalah public yang akan dijalankan ke main.go
+// sedangkan folder calcuate adalah private code yang hanya bisa di akses di folder yang sama diluar folder tidak bisa
+
+// private -> harus berisi algoritma yang menjalankan sistem, jadi code nya tidak bisa di akses public makanya di import ke func public 
+// public -> ada logic sederhana yang di gunakan menjalankan input atau ouput dan mengeksekusi code private setelah logicnya 

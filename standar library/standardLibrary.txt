@@ -1,0 +1,2 @@
+standard library adalah code yang di buat oleh golang tanpa pihak ketiga 
+

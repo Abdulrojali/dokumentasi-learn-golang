@@ -1,0 +1,9 @@
+
+
+// go.mod -> adalah indentitas atau manajemen file pada golang
+
+// cara membuat go mod
+
+// pertama buat root folder  contoh : mkdir api
+// kemudian di terminal ketik go mod init api
+// setelah itu go akan membuat folder go.mod berdasarkan inisiasi pada folder api
